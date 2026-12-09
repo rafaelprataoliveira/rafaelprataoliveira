@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/rafaelprataoliveira">
-  <img src="https://img.shields.io/badge/GitHub-Portfólio-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Portf%C3%B3lio-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -49,13 +49,14 @@ Tenho interesse em desafios técnicos, automação de processos e desenvolviment
 ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-Redes-2E8B57?style=flat-square)
+![SonicWall](https://img.shields.io/badge/SonicWall-Security-CC0000?style=flat-square)
 
 ### Segurança da informação e monitoramento
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-005571?style=flat-square&logo=wazuh&logoColor=white)
 ![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-ED1C24?style=flat-square)
 ![SIEM](https://img.shields.io/badge/SIEM-Monitoramento-333333?style=flat-square)
-![SonicWall](https://img.shields.io/badge/SonicWall-Security-CC0000?style=flat-square)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Blue_Team-1E90FF?style=flat-square)
 
 ### Desenvolvimento e automação
 
@@ -112,26 +113,44 @@ Solução desenvolvida para centralizar o monitoramento de impressoras de rede e
 
 ---
 
+## 🎓 Formação e certificações
+
+### Certificações profissionais
+
+**Analista SOC na Era da IA — IBSEC**
+
+- Emitida em setembro de 2026.
+- Credencial: `a1380c09e3f1c418`
+- Foco em operações de SOC, triagem de eventos de segurança e aplicação de Inteligência Artificial na resposta a incidentes.
+
+**Fortinet Certified Fundamentals in Cybersecurity — Fortinet**
+
+- Emitida em janeiro de 2026.
+- Validade até janeiro de 2028.
+- Credencial: `8942239361RP`
+
+### Treinamentos especializados
+
+**Treinamento Analista SOC — Hackone**
+
+- Emitido em setembro de 2026.
+- Carga horária: 11 horas.
+- Conteúdo: operações de SOC, resposta a incidentes, análise forense digital (DFIR), inteligência contra ameaças e segurança de endpoints (EDR/XDR).
+
+### Formação acadêmica
+
+- Análise e Desenvolvimento de Sistemas — Em andamento.
+
+---
+
 ## 🎯 Atualmente estudando e desenvolvendo
 
-- Fundamentos de Cybersecurity e operações Blue Team.
+- Operações de SOC e monitoramento de segurança.
 - Implementação e administração de soluções SIEM.
 - Detecção de ameaças e resposta a incidentes.
 - Administração de Windows Server e infraestrutura.
 - Segurança de redes e monitoramento de ambientes.
 - Automação de processos com Python e PowerShell.
-
----
-
-## 🎓 Formação e capacitação
-
-**Formação acadêmica**
-- Análise e Desenvolvimento de Sistemas — Em andamento.
-
-**Cursos e certificações**
-- Cisco — Introduction to Cybersecurity.
-- Fortinet — NSE 1.
-- Formação e laboratórios práticos em SOC e Blue Team.
 
 ---
 
